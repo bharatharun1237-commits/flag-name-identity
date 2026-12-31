@@ -1,0 +1,31 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Hugging Face local caches / generated test artifacts
+.cache/
+backend/tests/output/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
